@@ -1,5 +1,14 @@
 # @sveltejs/sv-utils
 
+## 0.3.2-next.0
+### Patch Changes
+
+
+- chore(svelte-config): `svelteConfig.read` now additinally exports full `ast` ([#1138](https://github.com/sveltejs/cli/pull/1138))
+
+
+- docs(svelte-config): fix incorrect documentation about default config file ([#1138](https://github.com/sveltejs/cli/pull/1138))
+
 ## 0.3.1
 ### Patch Changes
 

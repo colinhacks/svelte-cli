@@ -1,5 +1,26 @@
 # sv
 
+## 1.0.0-next.0
+### Major Changes
+
+
+- feat(migrate): `sveltekit-3` migration ([#1138](https://github.com/sveltejs/cli/pull/1138))
+
+
+### Minor Changes
+
+
+- feat(migrate): defer formatting to the project's own `format`/`fmt` script when present, falling back to `prettier` on modified files ([#1138](https://github.com/sveltejs/cli/pull/1138))
+
+
+### Patch Changes
+
+
+- chore(addons): rename `experimental` addon’s SvelteKit option to `kit-3-next` ([#1138](https://github.com/sveltejs/cli/pull/1138))
+
+- Updated dependencies [[`c7e7473`](https://github.com/sveltejs/cli/commit/c7e7473df952c295a93bcc8c2af36e0bca2fead1), [`c7e7473`](https://github.com/sveltejs/cli/commit/c7e7473df952c295a93bcc8c2af36e0bca2fead1)]:
+  - @sveltejs/sv-utils@0.3.2-next.0
+
 ## 0.16.5
 ### Patch Changes
 
